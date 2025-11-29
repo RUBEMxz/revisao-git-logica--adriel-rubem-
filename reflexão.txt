@@ -1,0 +1,16 @@
+#Questões
+
+1. Rastreabilidade no Git
+ A rastreabilidade é crucial porque permite acompanhar com precisão quem alterou o quê e em qual momento. Em ambientes colaborativos, isso garante transparência, facilita auditoria e impede que o histórico vire uma bagunça. Esse registro contínuo torna mais simples localizar erros e entender a evolução do projeto.
+2. Branches e decomposição
+ Criar branches no Git segue o princípio da decomposição: dividir um problema grande em partes menores. Cada branch representa uma tarefa isolada, permitindo desenvolver funcionalidades paralelamente sem interferir na base principal do código.
+3. Commits e sistematização
+ Com o git commit, cada modificação é registrada de forma organizada. Esse hábito cria um rastro lógico de alterações, permitindo acompanhar a trajetória do projeto, reverter etapas e manter uma evolução estável.
+4. Dedução e indução
+ Indução parte de casos específicos e gera conclusões gerais, porém prováveis, não certas. Dedução usa premissas aceitas como verdadeiras para chegar a conclusões garantidas. A lógica é essencial para estruturar raciocínios em matemática, ciência e computação. Confundir dedução com generalização é um equívoco conceitual.
+5. Git e lógica computacional
+ O git status analisa logicamente o estado atual dos arquivos. O git diff compara versões de forma direta. O git log permite deduzir a progressão do projeto. Git funciona com base em regras claras, seguindo uma lógica dedutiva que produz resultados previsíveis.
+
+
+A lógica dedutiva aparece no dia a dia com Git quando você usa pistas do próprio histórico para entender o que aconteceu no projeto. 
+Por exemplo: se ontem tudo funcionava e hoje algo quebrou, você olha os últimos commits e deduz que a causa está entre aquelas mudanças. O mesmo acontece ao comparar branches: você observa o que cada uma alterou e conclui como essas partes devem se juntar sem problemas. No fundo, o uso do Git envolve sempre esse raciocínio a partir de fatos conhecidos, datas, autores, alterações para chegar a uma conclusão lógica sobre onde está o erro, como organizar o trabalho ou qual passo seguir. É a mesma forma de pensar que usamos no cotidiano para resolver problemas analisando pequenas evidências
